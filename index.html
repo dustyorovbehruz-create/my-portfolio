@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behruz Dusiyorov | Frontend Developer</title>
+    <meta name="description" content="Zamonaviy frontend dasturchi portfoliosi. Yuqori sifatli va responziv veb-saytlar.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="navbar">
+        <div class="logo">Dev<span>Portfolio.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Asosiy</a></li>
+            <li><a href="#about">Men Haqimda</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#contact" class="btn-contact">Aloqa</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-reveal">
+            <div class="hero-content">
+                <p class="greeting">Assalomu alaykum, men</p>
+                <h1>Behruz <span class="highlight">Dusiyorov</span></h1>
+                <h1>Frontend <span class="highlight">Dasturchiman</span></h1>
+                <p class="subtitle">Men eng so'nggi texnologiyalar orqali yuqori sifatli, chiroyli va tez ishlaydigan zamonaviy veb-saytlarni yarataman.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Loyihalarni Ko'rish</a>
+                    <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-glass">
+                    <img src="./photo_2026-04-07_11-34-45.jpg" alt="Developer Avatar" id="hero-avatar">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-reveal">
+            <h2 class="section-title">Men <span>Haqimda</span></h2>
+            <div class="about-container glass-panel">
+                <p>Men zamonaviy veb-texnologiyalarga, ayniqsa frontend qismga qiziqaman. Har bir detalga e'tibor qaratib, nafaqat ishlaydigan, balki foydalanuvchiga zavq ulashadigan interfeyslarni qurishga intilaman.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>3+</h3>
+                        <p>Yillik Tajriba</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Bajarilgan Loyihalar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Sifat va Mijoz Mamnuniyati</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-reveal">
+            <h2 class="section-title">Mening <span>Ko'nikmalarim</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-panel">
+                    <h3>HTML & CSS</h3>
+                    <p>Semantik va animatsiyalarga boy strukturalar, Modern CSS (Grid, Flexbox, Animations).</p>
+                </div>
+                <div class="skill-card glass-panel">
+                    <h3>JavaScript (ES6+)</h3>
+                    <p>Brauzerda to'laqonli funksionallik va dinamik interfeyslarni qura olish layoqati.</p>
+                </div>
+                <div class="skill-card glass-panel">
+                    <h3>Frontend Frameworks</h3>
+                    <p>React, Next.js, Vue ixtiyoriy ravishda muammolarni hal qilish uchun tayyor.</p>
+                </div>
+                <div class="skill-card glass-panel">
+                    <h3>UI/UX & Design</h3>
+                    <p>Figma bilan ishlash, zamonaviy 'glassmorphism' va mikrodinamik dizayn qoidalari.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-reveal">
+            <h2 class="section-title">So'nggi <span>Loyihalar</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glass-panel">
+                    <img src="./ecommerce.png" alt="E-Commerce Sayt" class="project-img">
+                    <div class="project-info">
+                        <h3>E-Commerce Sayt</h3>
+                        <p>To'liq responsiv, zamonaviy internet do'kon. React va TailwindCSS orqali qilingan.</p>
+                        <a href="https://www.youtube.com/">bosganda yotsin</a>
+                    </div>
+                </div>
+                <div class="project-card glass-panel">
+                    <img src="./crm.png" alt="CRM Dashboard" class="project-img">
+                    <div class="project-info">
+                        <h3>Boshqaruv Paneli (CRM)</h3>
+                        <p>Murakkab statik ma'lumotlarni jozibali qilib grafiklarda tasvirlab beruvchi Dashboard loyiha.</p>
+                    </div>
+                </div>
+                <div class="project-card glass-panel">
+                    <img src="./crypto.png" alt="Kripto Treker" class="project-img">
+                    <div class="project-info">
+                        <h3>Kriptovalyuta Trekeri</h3>
+                        <p>Jonli tarzda api ulanib kriptolar narxlari va diagrammalarini chiqarib beruvchi zamonaviy dastur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-reveal">
+            <h2 class="section-title">Men Bilan <span>Bog'lanish</span></h2>
+            <div class="contact-container">
+                <form class="contact-form glass-panel">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="email" placeholder="Elektron Manzil (Email)" required>
+                    <textarea rows="5" placeholder="Xabaringiz..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zamonaviy Frontend Dasturchi. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
